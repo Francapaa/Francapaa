@@ -1,5 +1,3 @@
-<p>https://git-wrapped.com/profiles/Francapaa</p>
-
 <h1 align="center">Hi 👋, I'm Francisco Caparruva</h1>
 I am a 21 y/o software engineer with end-to-end experience designing and building high performance and scalable applications. Furthermore, one of my favorites activities is competitive programming. 
 
